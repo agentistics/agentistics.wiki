@@ -6,10 +6,15 @@
 - [Multi-Harness Support](Multi-Harness-Support)
 - [Architecture Overview](Architecture-Overview)
 
+**Run a central**
+- [Running a Central](Running-a-Central)
+- [Exposing a Central](Exposing-a-Central)
+
 **Guides**
 - [CLI — `agentop`](https://github.com/blpsoares/agentistics/blob/main/docs/cli.md)
-- [Docker deployment](https://github.com/blpsoares/agentistics/blob/main/docs/DEPLOY.md)
-- [Exposing a central](https://github.com/blpsoares/agentistics/blob/main/docs/exposure.md)
+- [Deploying a central](https://github.com/blpsoares/agentistics/blob/main/docs/central-deploy.md)
+- [Publishing a central](https://github.com/blpsoares/agentistics/blob/main/docs/exposure.md)
+- [Compose files (`docker/`)](https://github.com/blpsoares/agentistics/tree/main/docker)
 - [GitHub Actions tracking](https://github.com/blpsoares/agentistics/blob/main/docs/github-actions.md)
 - [MCP server](https://github.com/blpsoares/agentistics/blob/main/docs/mcp.md)
 - [Nay — AI chat](https://github.com/blpsoares/agentistics/blob/main/docs/nay.md)

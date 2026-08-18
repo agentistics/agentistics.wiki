@@ -19,6 +19,8 @@ repeating it; if something reads stale, the fix is a PR to the file under `docs/
 | 🤝 [**How We Work**](How-We-Work) | Issue → Project board → PR, the short version |
 | 🔀 [**Multi-Harness Support**](Multi-Harness-Support) | What's tracked per assistant, and what isn't |
 | 🏗️ [**Architecture Overview**](Architecture-Overview) | The monorepo, package by package |
+| 🚀 [**Running a Central**](Running-a-Central) | Three shapes — published image, built from source, or no Docker at all |
+| 🔐 [**Exposing a Central**](Exposing-a-Central) | Who can reach it, what it may do, and the checklist before going live |
 
 ## Everything else
 
