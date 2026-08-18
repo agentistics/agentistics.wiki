@@ -1,0 +1,2 @@
+---
+This wiki indexes [`docs/`](https://github.com/blpsoares/agentistics/tree/main/docs) — edit the docs there, not here. Process rules: [`AGENTS.md`](https://github.com/blpsoares/agentistics/blob/main/AGENTS.md) · Backlog: [Project board](https://github.com/users/blpsoares/projects/2) · [Discussions](https://github.com/blpsoares/agentistics/discussions) · [Report a bug](https://github.com/blpsoares/agentistics/issues/new?template=bug_report.yml)

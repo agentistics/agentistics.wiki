@@ -1,48 +1,31 @@
 # agentistics wiki
 
-This wiki is an **index into [`docs/`](https://github.com/blpsoares/agentistics/tree/main/docs)** —
-the real, versioned documentation. Wiki pages here link to the source of truth; they never repeat
-its prose. If a doc changes, edit it under `docs/` in a PR — this page just needs its link kept
-current.
+**agentistics** is a local analytics dashboard for AI coding assistants — tokens, costs, activity,
+projects, and agent metrics, computed from the data your coding assistants already write to disk.
+It tracks six harnesses (Claude Code, Codex, Gemini, Copilot, Antigravity, Kimi Code), runs
+solo on one machine or aggregated across a team, and nothing leaves your machine unless you turn
+Team Mode on yourself.
 
-See [How we work](How-We-Work) for the Issue → Project board → PR flow, and `AGENTS.md` in the repo
-root for the process rules every AI harness (and human) follows in this repo.
+This wiki is a **map**, not a copy. The real documentation is
+[`docs/`](https://github.com/blpsoares/agentistics/tree/main/docs) in the repo — versioned with the
+code, so it never drifts out of sync with what shipped. Every page here links to it rather than
+repeating it; if something reads stale, the fix is a PR to the file under `docs/`, not an edit here.
 
-## Guides
+## Start here
 
-- [CLI — `agentop`](https://github.com/blpsoares/agentistics/blob/main/docs/cli.md) — the single
-  binary: dashboard, sessions, hooks, events, team mode.
-- [Docker deployment](https://github.com/blpsoares/agentistics/blob/main/docs/DEPLOY.md) — running
-  a central aggregator with Docker Compose.
-- [Exposing a central on the internet](https://github.com/blpsoares/agentistics/blob/main/docs/exposure.md)
-- [GitHub Actions tracking](https://github.com/blpsoares/agentistics/blob/main/docs/github-actions.md) —
-  Claude Code usage from CI runners, per repository.
-- [MCP server](https://github.com/blpsoares/agentistics/blob/main/docs/mcp.md) — usage analytics as
-  MCP tools for any compatible client.
-- [Nay — AI chat assistant](https://github.com/blpsoares/agentistics/blob/main/docs/nay.md)
-- [OpenTelemetry integration](https://github.com/blpsoares/agentistics/blob/main/docs/opentelemetry.md)
-- [Data sources](https://github.com/blpsoares/agentistics/blob/main/docs/data-sources.md) — what
-  agentistics reads and why nothing leaves your machine.
+| | |
+|---|---|
+| 🚀 [**Getting Started**](Getting-Started) | Clone it, run it, build the binary |
+| 🤝 [**How We Work**](How-We-Work) | Issue → Project board → PR, the short version |
+| 🔀 [**Multi-Harness Support**](Multi-Harness-Support) | What's tracked per assistant, and what isn't |
+| 🏗️ [**Architecture Overview**](Architecture-Overview) | The monorepo, package by package |
 
-## Architecture and internals
+## Everything else
 
-- [Architecture](https://github.com/blpsoares/agentistics/blob/main/docs/architecture.md)
-- [Harness contract](https://github.com/blpsoares/agentistics/blob/main/docs/harness-contract.md) —
-  what every metric MUST mean across every harness. Read before adding a harness.
-- [Metrics and calculations](https://github.com/blpsoares/agentistics/blob/main/docs/metrics.md)
-- [Session manager](https://github.com/blpsoares/agentistics/blob/main/docs/session-manager.md) —
-  `agentop session`: start, list, attach, name, stop.
-- [Session events](https://github.com/blpsoares/agentistics/blob/main/docs/session-events.md) — the
-  event channel behind `agentop events`.
-- [Claude Code integration](https://github.com/blpsoares/agentistics/blob/main/docs/claude-integration.md) —
-  `agentop hooks`.
-- [Security model](https://github.com/blpsoares/agentistics/blob/main/docs/security.md)
+The sidebar groups the rest: deployment guides (Docker, exposing a central, GitHub Actions,
+OpenTelemetry, MCP), internals (the harness contract, metrics, session manager), and how to
+contribute (`AGENTS.md`, `CONTRIBUTING.md`, the [Project board](https://github.com/users/blpsoares/projects/2),
+[Discussions](https://github.com/blpsoares/agentistics/discussions)).
 
-## Contributing
-
-- [`AGENTS.md`](https://github.com/blpsoares/agentistics/blob/main/AGENTS.md) — process rules for
-  any AI harness (Issues, Project board, Discussions, docs).
-- [`CONTRIBUTING.md`](https://github.com/blpsoares/agentistics/blob/main/CONTRIBUTING.md) — dev
-  setup, tests, commit conventions.
-- [Project board](https://github.com/users/blpsoares/projects/2) — backlog, priorities, status.
-- [Discussions](https://github.com/blpsoares/agentistics/discussions) — ideas, Q&A, show and tell.
+Found something wrong or missing? [Open a Discussion](https://github.com/blpsoares/agentistics/discussions/categories/ideas)
+if it's a documentation gap, or edit the source under `docs/` directly and open a PR.
